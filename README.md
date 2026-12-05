@@ -1,0 +1,2 @@
+# FloAlgo-AI-Trader
+Trading 
